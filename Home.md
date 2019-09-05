@@ -36,9 +36,36 @@ Indent by at least 3 spaces for sublists
 
 ## Block of Code
 
+Three back-ticks , followed by an optional language indicator such as
+- JavaScript
+- Python
+- C
+- Java
+- SQL
+- HTML
+- CSS
+- SASS
+- PHP
+
+End the code with three back-ticks.
+
+JavaScript
 ```JavaScript
 let a = 123;
 for (b = 1; b < 10; b++) {
+   console.log(b);
+}
+```
+
+SQL
+```SQL
+SELECT * FROM ducks
+    WHERE name='Donald';
+```
+
+C/C++/C-Sharp
+```C
+for (int b = 1; b < 10; b++) {
    console.log(b);
 }
 ```
