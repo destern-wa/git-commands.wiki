@@ -2,6 +2,14 @@
 
 This is just a demonstration. Please see the ReadMe.md file.
 
+## Markdown help and cheat sheets
+
+- [Markdown guide](https://www.markdownguide.org)
+- [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
+- [Markdown - from the 'inventor'](https://daringfireball.net/projects/markdown/)
+
+Adrian's version of this wiki is at [https://github.com/PWA-GouldA/git-commands/wiki](https://github.com/PWA-GouldA/git-commands/wiki)
+
 # Sample MarkDown
 
 ## Heading 2
